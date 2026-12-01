@@ -1,0 +1,67 @@
+import React from 'react'
+import { FaLocationArrow, FaPhone, FaVoicemail } from 'react-icons/fa'
+import { MdLocationPin, MdMail } from 'react-icons/md'
+
+const Footer = () => {
+  return (
+    <>
+    
+    <footer className='px-16 bg-black text-white flex gap-4 py-8'>
+        <div className='w-1/4 text-sm'>
+            <img src="https://wptheme.co.in/organic-html/images/header1/logo.png " className='bg-white p-2' alt="" />
+            <p className='my-2'>Lorem nam enim expedita quibusdam est sit hic inventore placeat deserunt modi nesciunt saepe. In eaque earum aspernatur nesciunt expedita!</p>
+            <h4 className='flex gap-2 items-center mb-2'><MdLocationPin/> No 60 Lorem Street 6/2 Ludhiana city, India.</h4>
+            <h4 className='flex gap-2 items-center mb-2'><FaPhone/> Phone - +123 456 7890</h4>
+            <h4 className='flex gap-2 items-center mb-2'><MdMail/> Email - organicfoodsfruits@gmail.com</h4>
+        </div>
+        <div className='w-full py-4 mx-4'>
+
+        <div className='flex justify-between gap-4 '>
+            <h3 className='italic text-orange-400 text-2xl font-bold'>NEWSLETTER</h3>
+            <input type="text" placeholder='Email' className='px-4 py-2 w-full h-10 rounded-full border border-gray-400'/>
+            <button className='px-4 py-2 h-10 w-sm rounded-full border-0 bg-gray-600 text-white '>Subscribe Now</button>
+        </div>
+        <div className='my-8 flex gap-50'>
+          <div>
+            <h3 className='uppercase text-orange-400 text-xl font-bold'>categories</h3>
+            <hr className='w-8 border-amber-600 my-2'/>
+            <ul className='text-sm/8'>
+              <li>Vegatables</li>
+              <li>Fruits</li>
+              <li>Meats</li>
+              <li>Organic Foods</li>
+              <li>Others</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className='uppercase text-orange-400 text-xl font-bold'>My Account</h3>
+            <hr className='w-8 border-amber-600 my-2'/>
+            <ul className='text-sm/8'>
+              <li>Vegatables</li>
+              <li>Fruits</li>
+              <li>Meats</li>
+              <li>Organic Foods</li>
+              <li>Others</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className='uppercase text-orange-400 text-xl font-bold'>Stay connected</h3>
+            <hr className='w-8 border-amber-600 my-2'/>
+            <ul className='text-sm/8'>
+              <li>Facebook</li>
+              <li>Twitter</li>
+              <li>Google</li>
+              <li>Youtube</li>
+              <li>Linked In</li>
+            </ul>
+          </div>
+        </div>
+        </div>
+
+    </footer>
+    
+    </>
+  )
+}
+
+export default Footer
