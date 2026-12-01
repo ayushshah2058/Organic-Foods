@@ -4,8 +4,9 @@ import { BrowserRouter, Routes, Route, Link } from "react-router";
 const App = () => {
   return (
     <>
-    <h1>dsjfnkjdsfnkjfdnsjkn</h1>
+    <div className='text-center'>
     <Link to="/products">Products</Link>
+    </div>
     </>
   )
 }

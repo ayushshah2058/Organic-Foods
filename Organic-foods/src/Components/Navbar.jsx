@@ -5,19 +5,19 @@ const Navbar = () => {
   return (
    <>
    <header>
-    <div className='flex justify-between bg-black text-white p-2 px-16'>
-        <div className='flex gap-4'>
+    <div className='md:flex justify-between bg-black text-white p-2 md:px-8 lg:px-16 '>
+        <div className='md:flex gap-4'>
             <p className='flex items-center gap-3'><FaPhoneAlt/> Call us : +123 456 7890</p>
             <p className='flex items-center gap-3'><MdOutlineEmail /> Email : organicfoodsfruits@gmail.com</p>
         </div>
-        <div className='flex gap-4'>
+        <div className='flex gap-4 justify-between'>
              <p className='flex items-center gap-3'><MdSettings/> Setting</p>
             <p className='flex items-center gap-3'><FaCartArrowDown/> Cart</p>
             <p className='flex items-center gap-3'><MdManageAccounts/> My Account</p>
         </div>
     </div>
-        <nav className='h-20  text-lg font-medium px-16 py-2 '>
-            <ul className='flex justify-around items-center '>
+        <nav className='md:h-20 text-lg font-medium px-16 py-2 hidden md:block '>
+            <ul className='md:flex justify-around items-center '>
                 <li><a href="">Home</a></li>
                 <li><a href="">About us</a></li>
                 <li><a href="">Shop</a></li>
