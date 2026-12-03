@@ -11,7 +11,7 @@ const Footer = () => {
         <div className='w-full py-4 mx-4 max-w-7xl'>
 
         <div className='flex flex-wrap sm:flex-nowrap justify-center items-center gap-4'>
-            <img src="https://wptheme.co.in/organic-html/images/header1/logo.png " className='bg-white p-2 w-160 h-20' alt="" />
+            <img src="https://wptheme.co.in/organic-html/images/header1/logo.png " className='bg-white p-2 w-85 h-20' alt="" />
             <h3 className='italic text-orange-400 text-2xl font-bold my-2 text-center'>NEWSLETTER</h3>
             <input type="text" placeholder='Email' className='px-4 py-2 w-full sm:w-md h-10 rounded-full border border-gray-400 my-2'/>
             <button className='px-4 py-2 h-10 sm:w-sm rounded-full border-0 bg-gray-600 text-white '>Subscribe Now</button>
