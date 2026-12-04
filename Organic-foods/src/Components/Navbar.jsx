@@ -16,7 +16,8 @@ const Navbar = () => {
             <p className='flex items-center gap-3'><MdManageAccounts/> My Account</p>
         </div>
     </div>
-        <nav className='md:h-20 text-lg font-medium px-16 py-2 hidden md:block '>
+    <div>
+        <nav className='md:h-20 text-lg font-medium px-16 py-2 hidden md:block  '>
             <ul className='md:flex justify-around items-center '>
                 <li><a href="">Home</a></li>
                 <li><a href="">About us</a></li>
@@ -30,7 +31,7 @@ const Navbar = () => {
             </ul>
 
         </nav>
-
+    </div>
 
 
    </header>
