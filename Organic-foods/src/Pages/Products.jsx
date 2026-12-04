@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import Navbar from "../Components/Navbar"
 import Footer from "../Components/Footer";
 import Cards from "../Components/Cards";
-import { FaCartPlus, FaSquare } from "react-icons/fa";
+import { FaArrowLeft, FaArrowRight, FaCartPlus, FaSquare } from "react-icons/fa";
 import { FcLike } from "react-icons/fc";
 
 
@@ -16,7 +16,7 @@ const Products = () => {
    <p className="text-center text-xl font-medium uppercase text-gray-600 mt-2 "><Link to="/">Home</Link> / <Link to="/products">Shop</Link></p>
    </div>
    <div className="flex justify-center">
-   <main className="max-w-7xl justify-center sm:flex gap-4 my-4 ">
+   <main className="max-w-6xl justify-center sm:flex gap-4 my-4 ">
 
     <aside className="sm:w-1/4 hidden md:block">
        <div className="text-sm space-y-4 text-gray-500 my-4">
@@ -91,6 +91,19 @@ const Products = () => {
     </section>
    </main>
    </div>
+    <div className="flex justify-center my-4">
+      <div>
+        <ul className="flex items-center space-x-4 ">
+          <li>Pages</li>
+          <li className="px-4 py-3 border rounded-l-full border-amber-400  active:bg-orange-400 active:text-white"> <FaArrowLeft/></li>
+          <li className="rounded-full py-2 px-4 font-bold border border-orange-400 active:bg-orange-400 active:text-white">1</li>
+          <li className="rounded-full py-2 px-4 font-bold border border-orange-400 active:bg-orange-400 active:text-white">2</li>
+          <li className="rounded-full py-2 px-4 font-bold border border-orange-400 active:bg-orange-400 active:text-white">3</li>
+          <li className="rounded-full py-2 px-4 font-bold  border border-orange-400 active:bg-orange-400 active:text-white">4</li>
+          <li className="px-4 py-3 rounded-r-full border border-amber-400  active:bg-orange-400 active:text-white"> <FaArrowRight/></li>
+        </ul>
+      </div>
+    </div>
 
    <Footer/>
    </>
