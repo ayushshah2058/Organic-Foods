@@ -80,6 +80,14 @@ const Products = () => {
       <Cards/>
       <Cards/>
       <Cards/>
+      <Cards/>
+      <Cards/>
+      <Cards/>
+      <Cards/>
+      <Cards/>
+      <Cards/>
+      <Cards/>
+      <Cards/>
     </section>
    </main>
    </div>
