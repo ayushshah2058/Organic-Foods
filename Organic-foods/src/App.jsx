@@ -7,6 +7,7 @@ const App = () => {
     {/* APP */}
     <div className='text-center'>
     <Link to="/products">Products</Link>
+    <Link to="/product-view">Product-View</Link>
     </div>
     </>
   )

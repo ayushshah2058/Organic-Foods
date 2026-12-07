@@ -16,7 +16,8 @@ const Products = () => {
    <p className="text-center text-xl font-medium uppercase text-gray-600 mt-2 "><Link to="/">Home</Link> / <Link to="/products">Shop</Link></p>
    </div>
    <div className="flex justify-center">
-   <main className="max-w-7xl justify-center sm:flex gap-4 my-4 ">
+
+   <main className="max-w-6xl justify-center sm:flex gap-4 my-4 mx-16 ">
 
     <aside className="sm:w-1/4 hidden md:block">
        <div className="text-sm space-y-4 text-gray-500 my-4">

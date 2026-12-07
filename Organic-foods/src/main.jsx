@@ -15,7 +15,7 @@ createRoot(document.getElementById('root')).render(
     <Routes>
       <Route path="/" element={<App />} />
       <Route path="/products" element={<Products />} />
-      <Route path="/product-view" element={<ProductView />} />
+      <Route path="/product-view/:id" element={<ProductView />} />
       <Route path="/nav" element={<Navbar />} />
       <Route path="/footer" element={<Footer />} />
     </Routes>
