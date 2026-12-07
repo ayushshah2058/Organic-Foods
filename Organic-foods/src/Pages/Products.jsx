@@ -16,7 +16,7 @@ const Products = () => {
    <p className="text-center text-xl font-medium uppercase text-gray-600 mt-2 "><Link to="/">Home</Link> / <Link to="/products">Shop</Link></p>
    </div>
    <div className="flex justify-center">
-   <main className="max-w-6xl justify-center sm:flex gap-4 my-4 ">
+   <main className="max-w-7xl justify-center sm:flex gap-4 my-4 ">
 
     <aside className="sm:w-1/4 hidden md:block">
        <div className="text-sm space-y-4 text-gray-500 my-4">
@@ -75,6 +75,7 @@ const Products = () => {
     </aside>
     <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 justify-between h-fit">
       <Cards/>
+      {/* <Cards/>
       <Cards/>
       <Cards/>
       <Cards/>
@@ -86,8 +87,7 @@ const Products = () => {
       <Cards/>
       <Cards/>
       <Cards/>
-      <Cards/>
-      <Cards/>
+      <Cards/> */}
     </section>
    </main>
    </div>
