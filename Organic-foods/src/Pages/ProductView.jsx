@@ -2,7 +2,7 @@ import React from 'react'
 import product from '../assets/product.js'
 
 const ProductView = () => {
-    const singleProduct = product[2]
+    const singleProduct = product[id]
     console.log(singleProduct)
 
     
