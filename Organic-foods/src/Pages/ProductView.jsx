@@ -1,9 +1,13 @@
 import React from 'react'
 import product from '../assets/product.js'
+import { useParams } from 'react-router';
 
 const ProductView = () => {
-    const singleProduct = product[id]
-    console.log(singleProduct)
+    // const singleProduct = product[1]
+    // console.log(singleProduct)
+
+      const {id} = useParams()
+     const singleProduct = product[id];
 
     
   return (
